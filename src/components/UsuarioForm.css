@@ -1,0 +1,20 @@
+.usuario-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.usuario-form input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.usuario-form button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}

@@ -1,0 +1,48 @@
+.lista-usuarios {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-usuarios li {
+  background-color: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lista-usuarios li div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.btn-remover {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.btn-editar {
+  background-color: #efec44;
+  color: black;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.btn-salvar {
+  background-color: #44ef52;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.lista-usuarios button:hover {
+  opacity: 0.9;
+}
